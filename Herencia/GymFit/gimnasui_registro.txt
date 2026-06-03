@@ -1,0 +1,2 @@
+Musculacion, Cliente: Carlos Gomez, Pago: 45.0€, Acceso a , Horas mensuales: 4
+Piscina, Cliente: Ana Lopez, Pago: 35.5€, Acceso a sauna: true

@@ -1,0 +1,2 @@
+Manga, Titulo: Chainsaw man, Precio: 8.0, ¿Tomo unico?: false
+Comic, Titulo: Spider-Man: Blue, Precio: 22.5, Editorial: Panini Comics
