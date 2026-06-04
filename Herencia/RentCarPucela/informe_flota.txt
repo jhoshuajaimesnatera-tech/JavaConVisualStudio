@@ -1,0 +1,2 @@
+Coche, Matricula: 1234-FCD, Precio Base/Dia: 50.0, Precio total: 30.0
+Moto, Matricula: 5678-MKX, Precio Base/Dia: 30.0, Precio total: 0.0
